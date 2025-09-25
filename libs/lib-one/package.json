@@ -1,0 +1,9 @@
+{
+  "name": "@ts-workspace-bug-repro/lib-one",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.js",
+  "types": "./out-tsc/src/index.d.ts",
+  "sideEffects": false
+}

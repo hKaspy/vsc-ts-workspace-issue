@@ -1,0 +1,20 @@
+{
+  "name": "ts-workspace-bug-repro",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "build:lib": "tsc -b libs/lib-one/tsconfig.json",
+    "build:app": "tsc -b apps/app-one/tsconfig.json",
+    "tsc": "tsc"
+  },
+  "dependencies": {
+    "typescript": "5.8.2"
+  },
+  "workspaces": [
+    "apps/*",
+    "libs/*"
+  ],
+  "devDependencies": {
+    "@types/node": "^24.5.2"
+  }
+}

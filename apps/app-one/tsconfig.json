@@ -1,0 +1,14 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "include": ["src/**/*.ts", "src/**/*.js"],
+  "compilerOptions": {
+    "outDir": "./out-tsc",
+    "baseUrl": "./",
+    "allowJs": true,
+  },
+  "references": [
+    {
+      "path": "../../libs/lib-one"
+    },
+  ]
+}
