@@ -5,9 +5,9 @@ export function funcJsPlain(a, b, c) {
 
 /**
  * Adds two numbers and logs the third.
- * @param {number} a
- * @param {number} b
- * @param {number} c
+ * @param a
+ * @param b
+ * @param c
  */
 export function funcJsJsdoc(a, b, c) {
   console.log(c);
